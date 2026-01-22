@@ -7,7 +7,7 @@
 ```
 FastAPIProject1/
 ├── 1/           # FastAPI + PostgreSQL
-├── 2_3/         # GitHub Scrapper + ClickHouse  
+├── 2_3/         # GitHub Scrapper + ClickHouse
 ├── 4/           # ClickHouse SQL тесты
 └── setup-precommit.sh  # Настройка pre-commit для всех проектов
 ```
@@ -15,18 +15,21 @@ FastAPIProject1/
 ## 🚀 Проекты
 
 ### **1/ - FastAPI PostgreSQL Application**
+
 - Асинхронное FastAPI приложение с PostgreSQL
 - Repository pattern и Dependency Injection
 - Docker интеграция
 - Полный набор тестов
 
 ### **2_3/ - GitHub Repositories Scrapper**
+
 - Асинхронный скраппер GitHub репозиториев
 - ClickHouse для хранения данных
 - Database-agnostic архитектура
 - aiochclient для нативных async операций
 
 ### **4/ - ClickHouse Phrases Test**
+
 - Тестирование SQL запросов ClickHouse
 - Анализ кумулятивных данных по часам
 - Docker ClickHouse интеграция
@@ -43,9 +46,10 @@ FastAPIProject1/
 pre-commit run --all-files
 ```
 
-### Настроенные хуки:
+### Настроенные хуки
+
 - ✅ **Black** - форматирование кода
-- ✅ **isort** - сортировка импортов  
+- ✅ **isort** - сортировка импортов
 - ✅ **flake8** - линтинг
 - ✅ **mypy** - проверка типов
 - ✅ **bandit** - проверка безопасности
@@ -60,7 +64,7 @@ pre-commit run --all-files
 # Проект 1
 cd 1 && pytest tests/ -v
 
-# Проект 2_3  
+# Проект 2_3
 cd 2_3 && python tests/quick_test.py
 
 # Проект 4
